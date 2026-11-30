@@ -1,0 +1,6 @@
+shapes [1, 8, 8, 1, 8, 8] odd prime cycle counts {3: [8], 7: [4]}
+shapes [16, 2, 8, 8] odd prime cycle counts {3: [8, 9], 7: [4]}
+Orrick effective order 32 factorization {2: 5}
+Gaussian effective order 4 factorization {2: 2}
+affine all positive effective order 8 factorization {2: 3}
+affine Hadamard effective order 4 factorization {2: 2}

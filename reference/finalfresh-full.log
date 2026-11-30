@@ -1,0 +1,691 @@
+9 0 prefix-filter 1 simple 1 marked 1
+block certified 9 [1, 'db931f2c52980fd8b4e39cd6d903e0b0ccda6dac8031a234634cf75891d50703'] seconds 0.05
+10 0 prefix-filter 1 simple 1 marked 1
+10 1 prefix-filter 1 simple 2 marked 2
+10 2 prefix-filter 2 simple 4 marked 4
+10 3 prefix-filter 5 simple 9 marked 9
+10 4 prefix-filter 3 simple 12 marked 12
+10 5 prefix-filter 0 simple 12 marked 12
+10 6 prefix-filter 0 simple 12 marked 12
+10 7 prefix-filter 0 simple 12 marked 12
+10 8 prefix-filter 0 simple 12 marked 12
+block certified 10 [12, 'ab847bbf672c00a5b8308383a1618cce44946441a4f1b6e05026dbb0350b2307'] seconds 0.42
+11 0 prefix-filter 1 simple 1 marked 2
+11 1 prefix-filter 1 simple 2 marked 3
+11 2 prefix-filter 2 simple 4 marked 5
+11 3 prefix-filter 5 simple 9 marked 10
+11 4 prefix-filter 11 simple 20 marked 21
+11 5 prefix-filter 26 simple 46 marked 47
+11 6 prefix-filter 48 simple 94 marked 95
+11 7 prefix-filter 55 simple 149 marked 150
+11 8 prefix-filter 43 simple 192 marked 193
+11 9 prefix-filter 25 simple 217 marked 218
+11 10 prefix-filter 14 simple 228 marked 229
+11 11 prefix-filter 3 simple 228 marked 229
+11 12 prefix-filter 2 simple 228 marked 229
+11 13 prefix-filter 0 simple 228 marked 229
+11 14 prefix-filter 0 simple 228 marked 229
+block certified 11 [200, 'aec51e47bcff887214e2c0f7990f070d5e2e262500b2b021f1dc14b9bf03ff34'] seconds 0.75
+12 0 prefix-filter 1 simple 1 marked 2
+12 1 prefix-filter 1 simple 2 marked 6
+12 2 prefix-filter 2 simple 4 marked 22
+12 3 prefix-filter 5 simple 9 marked 32
+12 4 prefix-filter 11 simple 20 marked 43
+12 5 prefix-filter 26 simple 46 marked 69
+12 6 prefix-filter 67 simple 113 marked 136
+12 7 prefix-filter 160 simple 273 marked 296
+12 8 prefix-filter 316 simple 589 marked 612
+12 9 prefix-filter 451 simple 1040 marked 1063
+12 10 prefix-filter 412 simple 1452 marked 1475
+12 11 prefix-filter 256 simple 1708 marked 1731
+12 12 prefix-filter 122 simple 1830 marked 1853
+12 13 prefix-filter 54 simple 1884 marked 1907
+12 14 prefix-filter 21 simple 1905 marked 1928
+12 15 prefix-filter 13 simple 1918 marked 1941
+12 16 prefix-filter 9 simple 1927 marked 1950
+12 17 prefix-filter 5 simple 1932 marked 1955
+12 18 prefix-filter 6 simple 1938 marked 1961
+block certified 12 [1892, 'aac6af2e5a2d01a6cc3a21f771691cb4e6335bcdb8ae6dfb2442ed53232dd337'] seconds 3.6
+13 0 prefix-filter 1 simple 1 marked 4
+13 1 prefix-filter 1 simple 2 marked 9
+13 2 prefix-filter 2 simple 4 marked 27
+13 3 prefix-filter 5 simple 9 marked 84
+13 4 prefix-filter 11 simple 20 marked 164
+13 5 prefix-filter 26 simple 46 marked 226
+13 6 prefix-filter 68 simple 114 marked 323
+13 7 prefix-filter 175 simple 289 marked 498
+13 8 prefix-filter 469 simple 758 marked 967
+13 9 prefix-filter 1074 simple 1832 marked 2041
+13 10 prefix-filter 1844 simple 3676 marked 3885
+13 11 prefix-filter 2265 simple 5941 marked 6150
+13 12 prefix-filter 1971 simple 7906 marked 8115
+13 13 prefix-filter 1282 simple 9158 marked 9367
+13 14 prefix-filter 715 simple 9772 marked 9981
+13 15 prefix-filter 336 simple 9987 marked 10196
+13 16 prefix-filter 183 simple 10081 marked 10290
+13 17 prefix-filter 73 simple 10108 marked 10317
+13 18 prefix-filter 59 simple 10124 marked 10333
+13 19 prefix-filter 29 simple 10128 marked 10337
+13 20 prefix-filter 27 simple 10132 marked 10341
+13 21 prefix-filter 13 simple 10135 marked 10344
+block certified 13 [8453, '228118d767735a7668aa236d9cff08d53da030c919e61c0c3d19dfeacdef1607'] seconds 22.77
+14 0 prefix-filter 1 simple 1 marked 5
+14 1 prefix-filter 1 simple 2 marked 17
+14 2 prefix-filter 2 simple 4 marked 37
+14 3 prefix-filter 5 simple 9 marked 100
+14 4 prefix-filter 11 simple 20 marked 283
+14 5 prefix-filter 26 simple 46 marked 535
+14 6 prefix-filter 68 simple 114 marked 746
+14 7 prefix-filter 176 simple 290 marked 1000
+14 8 prefix-filter 489 simple 779 marked 1491
+14 9 prefix-filter 1334 simple 2113 marked 2825
+14 10 prefix-filter 2869 simple 4982 marked 5694
+14 11 prefix-filter 4283 simple 9265 marked 9977
+14 12 prefix-filter 4110 simple 13375 marked 14087
+14 13 prefix-filter 2576 simple 15951 marked 16663
+14 14 prefix-filter 1124 simple 17075 marked 17787
+14 15 prefix-filter 412 simple 17487 marked 18199
+14 16 prefix-filter 140 simple 17627 marked 18339
+14 17 prefix-filter 39 simple 17666 marked 18378
+14 18 prefix-filter 16 simple 17682 marked 18394
+14 19 prefix-filter 3 simple 17685 marked 18397
+14 20 prefix-filter 2 simple 17687 marked 18399
+14 21 prefix-filter 0 simple 17687 marked 18399
+14 22 prefix-filter 0 simple 17687 marked 18399
+14 23 prefix-filter 1 simple 17688 marked 18400
+14 24 prefix-filter 1 simple 17689 marked 18401
+block certified 14 [17820, '37fcacb99e9d103a07f58152dba8b050d07f57ba7194c58b3a9dd12a8acd2c3a'] seconds 79.08
+15 0 prefix-filter 1 simple 1 marked 5
+15 1 prefix-filter 1 simple 2 marked 25
+15 2 prefix-filter 2 simple 4 marked 51
+15 3 prefix-filter 5 simple 9 marked 120
+15 4 prefix-filter 11 simple 20 marked 316
+15 5 prefix-filter 26 simple 46 marked 754
+15 6 prefix-filter 68 simple 114 marked 1216
+15 7 prefix-filter 177 simple 291 marked 1627
+15 8 prefix-filter 495 simple 786 marked 2246
+15 9 prefix-filter 1407 simple 2193 marked 3682
+15 10 prefix-filter 3314 simple 5507 marked 6996
+15 11 prefix-filter 5252 simple 10758 marked 12247
+15 12 prefix-filter 5162 simple 15920 marked 17409
+15 13 prefix-filter 3555 simple 19475 marked 20964
+15 14 prefix-filter 1826 simple 21292 marked 22781
+15 15 prefix-filter 741 simple 21999 marked 23488
+15 16 prefix-filter 310 simple 22213 marked 23702
+15 17 prefix-filter 103 simple 22250 marked 23739
+15 18 prefix-filter 26 simple 22258 marked 23747
+15 19 prefix-filter 10 simple 22261 marked 23750
+15 20 prefix-filter 4 simple 22261 marked 23750
+15 21 prefix-filter 5 simple 22261 marked 23750
+15 22 prefix-filter 1 simple 22261 marked 23750
+15 23 prefix-filter 0 simple 22261 marked 23750
+15 24 prefix-filter 0 simple 22261 marked 23750
+15 25 prefix-filter 0 simple 22261 marked 23750
+15 26 prefix-filter 0 simple 22261 marked 23750
+block certified 15 [20644, '6bcf3f86e9778c9dec87c5a92c593b13b5d1d8866c8116165687a14cc4f209ec'] seconds 142.39
+16 0 prefix-filter 1 simple 1 marked 5
+16 1 prefix-filter 1 simple 2 marked 26
+16 2 prefix-filter 2 simple 4 marked 87
+16 3 prefix-filter 5 simple 9 marked 159
+16 4 prefix-filter 11 simple 20 marked 361
+16 5 prefix-filter 26 simple 46 marked 911
+16 6 prefix-filter 68 simple 114 marked 1534
+16 7 prefix-filter 177 simple 291 marked 2014
+16 8 prefix-filter 496 simple 787 marked 2661
+16 9 prefix-filter 1409 simple 2196 marked 4099
+16 10 prefix-filter 3145 simple 5341 marked 7244
+16 11 prefix-filter 4164 simple 9505 marked 11408
+16 12 prefix-filter 2981 simple 12486 marked 14389
+16 13 prefix-filter 1393 simple 13879 marked 15782
+16 14 prefix-filter 445 simple 14324 marked 16227
+16 15 prefix-filter 131 simple 14455 marked 16358
+16 16 prefix-filter 29 simple 14484 marked 16387
+16 17 prefix-filter 2 simple 14486 marked 16389
+16 18 prefix-filter 0 simple 14486 marked 16389
+16 19 prefix-filter 0 simple 14486 marked 16389
+16 20 prefix-filter 0 simple 14486 marked 16389
+16 21 prefix-filter 0 simple 14486 marked 16389
+16 22 prefix-filter 0 simple 14486 marked 16389
+16 23 prefix-filter 0 simple 14486 marked 16389
+16 24 prefix-filter 0 simple 14486 marked 16389
+16 25 prefix-filter 0 simple 14486 marked 16389
+16 26 prefix-filter 0 simple 14486 marked 16389
+16 27 prefix-filter 0 simple 14486 marked 16389
+block certified 16 [15228, 'a80bd0ed2301cf0650df9c20c65051c4f7b40c1aeac889ac49d228c06a29f6de'] seconds 82.42
+17 0 prefix-filter 1 simple 1 marked 5
+17 1 prefix-filter 1 simple 2 marked 26
+17 2 prefix-filter 2 simple 4 marked 101
+17 3 prefix-filter 5 simple 9 marked 173
+17 4 prefix-filter 11 simple 20 marked 372
+17 5 prefix-filter 26 simple 46 marked 915
+17 6 prefix-filter 68 simple 114 marked 1440
+17 7 prefix-filter 177 simple 291 marked 1802
+17 8 prefix-filter 496 simple 787 marked 2435
+17 9 prefix-filter 1343 simple 2130 marked 3860
+17 10 prefix-filter 2364 simple 4494 marked 6224
+17 11 prefix-filter 1868 simple 6362 marked 8092
+17 12 prefix-filter 948 simple 7310 marked 9040
+17 13 prefix-filter 465 simple 7775 marked 9505
+17 14 prefix-filter 120 simple 7895 marked 9625
+17 15 prefix-filter 37 simple 7932 marked 9662
+17 16 prefix-filter 19 simple 7945 marked 9675
+17 17 prefix-filter 5 simple 7945 marked 9675
+17 18 prefix-filter 0 simple 7945 marked 9675
+17 19 prefix-filter 0 simple 7945 marked 9675
+17 20 prefix-filter 0 simple 7945 marked 9675
+17 21 prefix-filter 0 simple 7945 marked 9675
+17 22 prefix-filter 0 simple 7945 marked 9675
+17 23 prefix-filter 0 simple 7945 marked 9675
+17 24 prefix-filter 0 simple 7945 marked 9675
+17 25 prefix-filter 0 simple 7945 marked 9675
+17 26 prefix-filter 0 simple 7945 marked 9675
+17 27 prefix-filter 0 simple 7945 marked 9675
+17 28 prefix-filter 0 simple 7945 marked 9675
+block certified 17 [8276, '17900cd5a4cf4e078a2a517fc492b025335c859b1b5f26688380720c260252a8'] seconds 44.32
+18 0 prefix-filter 1 simple 1 marked 5
+18 1 prefix-filter 1 simple 2 marked 26
+18 2 prefix-filter 2 simple 4 marked 85
+18 3 prefix-filter 5 simple 9 marked 154
+18 4 prefix-filter 11 simple 20 marked 343
+18 5 prefix-filter 26 simple 46 marked 746
+18 6 prefix-filter 68 simple 114 marked 1014
+18 7 prefix-filter 177 simple 291 marked 1256
+18 8 prefix-filter 488 simple 779 marked 1796
+18 9 prefix-filter 1027 simple 1806 marked 2823
+18 10 prefix-filter 848 simple 2654 marked 3671
+18 11 prefix-filter 327 simple 2981 marked 3998
+18 12 prefix-filter 124 simple 3105 marked 4122
+18 13 prefix-filter 23 simple 3128 marked 4145
+18 14 prefix-filter 6 simple 3134 marked 4151
+18 15 prefix-filter 3 simple 3137 marked 4154
+18 16 prefix-filter 1 simple 3138 marked 4155
+18 17 prefix-filter 0 simple 3138 marked 4155
+18 18 prefix-filter 0 simple 3138 marked 4155
+18 19 prefix-filter 0 simple 3138 marked 4155
+18 20 prefix-filter 0 simple 3138 marked 4155
+18 21 prefix-filter 0 simple 3138 marked 4155
+18 22 prefix-filter 0 simple 3138 marked 4155
+18 23 prefix-filter 0 simple 3138 marked 4155
+18 24 prefix-filter 0 simple 3138 marked 4155
+18 25 prefix-filter 0 simple 3138 marked 4155
+18 26 prefix-filter 0 simple 3138 marked 4155
+18 27 prefix-filter 0 simple 3138 marked 4155
+block certified 18 [3545, '1865aaa40f8801f805cb9d03966db2f71ddfea43c6750b8d4e848e2042e8118d'] seconds 15.65
+19 0 prefix-filter 1 simple 1 marked 5
+19 1 prefix-filter 1 simple 2 marked 26
+19 2 prefix-filter 2 simple 4 marked 49
+19 3 prefix-filter 5 simple 9 marked 110
+19 4 prefix-filter 11 simple 20 marked 295
+19 5 prefix-filter 26 simple 46 marked 468
+19 6 prefix-filter 68 simple 114 marked 570
+19 7 prefix-filter 176 simple 290 marked 768
+19 8 prefix-filter 399 simple 689 marked 1195
+19 9 prefix-filter 306 simple 995 marked 1501
+19 10 prefix-filter 82 simple 1077 marked 1583
+19 11 prefix-filter 40 simple 1117 marked 1623
+19 12 prefix-filter 22 simple 1139 marked 1645
+19 13 prefix-filter 0 simple 1139 marked 1645
+19 14 prefix-filter 0 simple 1139 marked 1645
+19 15 prefix-filter 0 simple 1139 marked 1645
+19 16 prefix-filter 0 simple 1139 marked 1645
+19 17 prefix-filter 0 simple 1139 marked 1645
+19 18 prefix-filter 0 simple 1139 marked 1645
+19 19 prefix-filter 0 simple 1139 marked 1645
+19 20 prefix-filter 0 simple 1139 marked 1645
+19 21 prefix-filter 0 simple 1139 marked 1645
+19 22 prefix-filter 0 simple 1139 marked 1645
+19 23 prefix-filter 0 simple 1139 marked 1645
+19 24 prefix-filter 0 simple 1139 marked 1645
+19 25 prefix-filter 0 simple 1139 marked 1645
+19 26 prefix-filter 0 simple 1139 marked 1645
+19 27 prefix-filter 0 simple 1139 marked 1645
+block certified 19 [1319, '16b83c3f2738741d5ec1ee80ac86604544f443681dae874495bd089f7aa47f51'] seconds 9.19
+20 0 prefix-filter 1 simple 1 marked 5
+20 1 prefix-filter 1 simple 2 marked 21
+20 2 prefix-filter 2 simple 4 marked 39
+20 3 prefix-filter 5 simple 9 marked 96
+20 4 prefix-filter 11 simple 20 marked 176
+20 5 prefix-filter 26 simple 46 marked 213
+20 6 prefix-filter 68 simple 114 marked 281
+20 7 prefix-filter 146 simple 260 marked 427
+20 8 prefix-filter 72 simple 332 marked 499
+20 9 prefix-filter 13 simple 345 marked 512
+20 10 prefix-filter 6 simple 351 marked 518
+20 11 prefix-filter 2 simple 353 marked 520
+20 12 prefix-filter 0 simple 353 marked 520
+20 13 prefix-filter 0 simple 353 marked 520
+20 14 prefix-filter 0 simple 353 marked 520
+20 15 prefix-filter 0 simple 353 marked 520
+20 16 prefix-filter 0 simple 353 marked 520
+20 17 prefix-filter 0 simple 353 marked 520
+20 18 prefix-filter 0 simple 353 marked 520
+20 19 prefix-filter 0 simple 353 marked 520
+20 20 prefix-filter 0 simple 353 marked 520
+20 21 prefix-filter 0 simple 353 marked 520
+20 22 prefix-filter 0 simple 353 marked 520
+20 23 prefix-filter 0 simple 353 marked 520
+20 24 prefix-filter 0 simple 353 marked 520
+20 25 prefix-filter 0 simple 353 marked 520
+block certified 20 [432, '3bf29da8a8041a08ff49289a616bf03471796739963f860a3f80edd2b36e34ed'] seconds 5.07
+21 0 prefix-filter 1 simple 1 marked 5
+21 1 prefix-filter 1 simple 2 marked 10
+21 2 prefix-filter 2 simple 4 marked 26
+21 3 prefix-filter 5 simple 9 marked 54
+21 4 prefix-filter 11 simple 20 marked 65
+21 5 prefix-filter 26 simple 46 marked 91
+21 6 prefix-filter 51 simple 97 marked 142
+21 7 prefix-filter 9 simple 106 marked 151
+21 8 prefix-filter 2 simple 108 marked 153
+21 9 prefix-filter 1 simple 109 marked 154
+21 10 prefix-filter 1 simple 110 marked 155
+21 11 prefix-filter 0 simple 110 marked 155
+21 12 prefix-filter 0 simple 110 marked 155
+21 13 prefix-filter 0 simple 110 marked 155
+21 14 prefix-filter 0 simple 110 marked 155
+21 15 prefix-filter 0 simple 110 marked 155
+21 16 prefix-filter 0 simple 110 marked 155
+21 17 prefix-filter 0 simple 110 marked 155
+21 18 prefix-filter 0 simple 110 marked 155
+21 19 prefix-filter 0 simple 110 marked 155
+21 20 prefix-filter 0 simple 110 marked 155
+21 21 prefix-filter 0 simple 110 marked 155
+21 22 prefix-filter 0 simple 110 marked 155
+block certified 21 [137, '2e52f414127ba4f79fecbfe5d6bdd44611a6f39994103c545bc3037ee7107813'] seconds 4.78
+22 0 prefix-filter 1 simple 1 marked 2
+22 1 prefix-filter 1 simple 2 marked 6
+22 2 prefix-filter 2 simple 4 marked 11
+22 3 prefix-filter 5 simple 9 marked 16
+22 4 prefix-filter 11 simple 20 marked 27
+22 5 prefix-filter 9 simple 29 marked 36
+22 6 prefix-filter 1 simple 30 marked 37
+22 7 prefix-filter 0 simple 30 marked 37
+22 8 prefix-filter 0 simple 30 marked 37
+22 9 prefix-filter 0 simple 30 marked 37
+22 10 prefix-filter 0 simple 30 marked 37
+22 11 prefix-filter 0 simple 30 marked 37
+22 12 prefix-filter 0 simple 30 marked 37
+22 13 prefix-filter 0 simple 30 marked 37
+22 14 prefix-filter 0 simple 30 marked 37
+22 15 prefix-filter 0 simple 30 marked 37
+22 16 prefix-filter 0 simple 30 marked 37
+22 17 prefix-filter 0 simple 30 marked 37
+22 18 prefix-filter 0 simple 30 marked 37
+block certified 22 [36, '086cf31ac8bc2af34047429fcbef9120402c64509a3df376db3088a1356f32bb'] seconds 3.0
+23 0 prefix-filter 1 simple 1 marked 2
+23 1 prefix-filter 1 simple 2 marked 3
+23 2 prefix-filter 2 simple 4 marked 5
+23 3 prefix-filter 5 simple 9 marked 10
+23 4 prefix-filter 0 simple 9 marked 10
+23 5 prefix-filter 0 simple 9 marked 10
+23 6 prefix-filter 0 simple 9 marked 10
+23 7 prefix-filter 0 simple 9 marked 10
+23 8 prefix-filter 0 simple 9 marked 10
+23 9 prefix-filter 0 simple 9 marked 10
+23 10 prefix-filter 0 simple 9 marked 10
+23 11 prefix-filter 0 simple 9 marked 10
+23 12 prefix-filter 0 simple 9 marked 10
+23 13 prefix-filter 0 simple 9 marked 10
+23 14 prefix-filter 0 simple 9 marked 10
+block certified 23 [10, 'c872e60b895047f41fa9f8178926a93c35653c4fcb3a695309ec9a14ff42437b'] seconds 2.2
+24 0 prefix-filter 1 simple 1 marked 1
+24 1 prefix-filter 1 simple 2 marked 2
+24 2 prefix-filter 0 simple 2 marked 2
+24 3 prefix-filter 0 simple 2 marked 2
+24 4 prefix-filter 0 simple 2 marked 2
+24 5 prefix-filter 0 simple 2 marked 2
+24 6 prefix-filter 0 simple 2 marked 2
+24 7 prefix-filter 0 simple 2 marked 2
+24 8 prefix-filter 0 simple 2 marked 2
+block certified 24 [2, 'ee4c46364f0418b5444ad78d648acdecad10850d5989f9d48062812fd094a54e'] seconds 0.4
+25 0 prefix-filter 1 simple 1 marked 1
+block certified 25 [1, '9d1ef7c4344cf9a87b433fc6e04b4cc156fc5180955e18abed792d97ff674ad7'] seconds 0.02
+9 cap 0 Counter({'tested': 1})
+10 cap 1 Counter({'tested': 16})
+11 cap 2 Counter({'tested': 302})
+12 cap 3 Counter({'tested': 3181, 'positive': 5})
+13 cap 3 Counter({'tested': 18273, 'positive': 12})
+14 cap 4 Counter({'tested': 64297, 'positive': 22})
+15 cap 5 Counter({'tested': 195678, 'positive': 44})
+16 cap 5 Counter({'tested': 379012, 'positive': 75})
+17 cap 5 Counter({'tested': 549206, 'positive': 324})
+complete Counter({'tested': 549206, 'positive': 324})
+complete Counter({'empty': 188, 'sep': 132, 'survives': 4}) remaining 4
+[(44, 16, 9007199254740992, 'survives', 23, [1, 1, 2, 14, 16]), (50, 16, 9007199254740992, 'survives', 23, [1, 1, 2, 14, 16]), (52, 16, 9007199254740992, 'survives', 41, [2, 8, 8, 16]), (323, 17, 9007199254740992, 'survives', 50, [1, 1, 8, 8, 8, 8])]
+0 sep 1
+1 empty 0
+2 empty 0
+3 sep 8
+4 sep 8
+5 sep 4
+6 empty 0
+7 empty 0
+8 empty 0
+9 empty 0
+10 sep 14
+11 sep 36
+12 sep 12
+13 sep 12
+14 sep 12
+15 sep 12
+16 sep 12
+17 sep 12
+18 sep 12
+19 sep 12
+20 sep 12
+21 sep 12
+22 sep 8
+23 sep 8
+24 sep 8
+25 sep 8
+26 sep 8
+27 sep 8
+28 sep 8
+29 sep 8
+30 sep 8
+31 sep 3
+32 sep 1
+33 sep 10
+34 empty 0
+35 sep 1
+36 sep 1
+37 empty 0
+38 sep 3
+39 sep 3
+40 empty 0
+41 empty 0
+42 empty 0
+43 empty 0
+44 survives 23
+45 sep 1
+46 sep 1
+47 sep 1
+48 sep 1
+49 empty 0
+50 survives 23
+51 sep 9
+52 survives 57
+53 sep 1
+54 sep 1
+55 sep 1
+56 sep 1
+57 sep 1
+58 sep 1
+59 sep 1
+60 sep 1
+61 empty 0
+62 empty 0
+63 sep 1
+64 sep 1
+65 sep 1
+66 sep 1
+67 sep 1
+68 sep 1
+69 sep 1
+70 sep 1
+71 sep 1
+72 sep 5
+73 sep 12
+74 sep 3
+75 empty 0
+76 sep 4
+77 sep 4
+78 empty 0
+79 sep 16
+80 sep 16
+81 empty 0
+82 sep 16
+83 sep 16
+84 empty 0
+85 sep 16
+86 sep 16
+87 sep 16
+88 sep 16
+89 empty 0
+90 empty 0
+91 sep 16
+92 sep 16
+93 sep 16
+94 sep 16
+95 empty 0
+96 empty 0
+97 sep 16
+98 sep 16
+99 sep 16
+100 sep 16
+101 empty 0
+102 empty 0
+103 sep 16
+104 sep 16
+105 empty 0
+106 empty 0
+107 empty 0
+108 empty 0
+109 empty 0
+110 empty 0
+111 empty 0
+112 empty 0
+113 empty 0
+114 empty 0
+115 empty 0
+116 empty 0
+117 empty 0
+118 empty 0
+119 empty 0
+120 empty 0
+121 empty 0
+122 empty 0
+123 empty 0
+124 empty 0
+125 empty 0
+126 empty 0
+127 empty 0
+128 empty 0
+129 empty 0
+130 empty 0
+131 empty 0
+132 empty 0
+133 empty 0
+134 empty 0
+135 empty 0
+136 empty 0
+137 empty 0
+138 empty 0
+139 empty 0
+140 empty 0
+141 empty 0
+142 empty 0
+143 empty 0
+144 empty 0
+145 empty 0
+146 empty 0
+147 empty 0
+148 empty 0
+149 empty 0
+150 empty 0
+151 empty 0
+152 empty 0
+153 empty 0
+154 empty 0
+155 empty 0
+156 empty 0
+157 empty 0
+158 empty 0
+159 empty 0
+160 empty 0
+161 empty 0
+162 empty 0
+163 empty 0
+164 empty 0
+165 empty 0
+166 empty 0
+167 empty 0
+168 empty 0
+169 empty 0
+170 empty 0
+171 empty 0
+172 empty 0
+173 empty 0
+174 empty 0
+175 empty 0
+176 empty 0
+177 sep 1
+178 sep 1
+179 sep 1
+180 sep 1
+181 sep 16
+182 sep 20
+183 sep 20
+184 sep 20
+185 sep 20
+186 sep 20
+187 sep 20
+188 sep 20
+189 sep 20
+190 sep 20
+191 sep 20
+192 sep 20
+193 sep 20
+194 sep 20
+195 sep 20
+196 sep 20
+197 sep 20
+198 sep 20
+199 sep 20
+200 sep 20
+201 sep 20
+202 sep 20
+203 sep 20
+204 sep 20
+205 sep 20
+206 sep 20
+207 sep 20
+208 sep 20
+209 sep 20
+210 sep 20
+211 empty 0
+212 empty 0
+213 empty 0
+214 empty 0
+215 empty 0
+216 empty 0
+217 sep 2
+218 sep 2
+219 sep 2
+220 sep 2
+221 empty 0
+222 empty 0
+223 sep 16
+224 sep 8
+225 sep 8
+226 sep 10
+227 sep 10
+228 sep 10
+229 sep 10
+230 sep 6
+231 sep 6
+232 sep 6
+233 sep 6
+234 sep 22
+235 empty 0
+236 empty 0
+237 empty 0
+238 empty 0
+239 empty 0
+240 empty 0
+241 empty 0
+242 empty 0
+243 empty 0
+244 empty 0
+245 empty 0
+246 empty 0
+247 empty 0
+248 empty 0
+249 empty 0
+250 empty 0
+251 empty 0
+252 empty 0
+253 empty 0
+254 empty 0
+255 empty 0
+256 empty 0
+257 empty 0
+258 empty 0
+259 empty 0
+260 empty 0
+261 empty 0
+262 empty 0
+263 empty 0
+264 empty 0
+265 empty 0
+266 empty 0
+267 empty 0
+268 empty 0
+269 empty 0
+270 empty 0
+271 empty 0
+272 empty 0
+273 empty 0
+274 empty 0
+275 empty 0
+276 empty 0
+277 empty 0
+278 empty 0
+279 empty 0
+280 empty 0
+281 empty 0
+282 empty 0
+283 empty 0
+284 empty 0
+285 empty 0
+286 empty 0
+287 empty 0
+288 empty 0
+289 empty 0
+290 empty 0
+291 empty 0
+292 empty 0
+293 empty 0
+294 empty 0
+295 empty 0
+296 empty 0
+297 empty 0
+298 empty 0
+299 empty 0
+300 sep 16
+301 empty 0
+302 empty 0
+303 empty 0
+304 empty 0
+305 sep 8
+306 empty 0
+307 sep 12
+308 empty 0
+309 empty 0
+310 empty 0
+311 empty 0
+312 empty 0
+313 empty 0
+314 empty 0
+315 empty 0
+316 empty 0
+317 empty 0
+318 empty 0
+319 empty 0
+320 empty 0
+321 sep 16
+322 sep 20
+323 survives 50
+rational column audit {'sep': 132, 'empty': 188, 'survives': 4}
+input 4 spectra 3 permitted Gram pairs 2
+52 52 9007199254740992 16 16
+323 323 9007199254740992 17 17
+integer moments 0 Gram pairs [(44, 44), (44, 50), (44, 52), (44, 323), (50, 50), (50, 52), (50, 323), (52, 52), (52, 323), (323, 323)]
+integer moments 1 Gram pairs [(44, 44), (52, 52), (323, 323)]
+integer moments 2 Gram pairs [(52, 52), (323, 323)]
+integer moments 3 Gram pairs [(52, 52), (323, 323)]
+integer moments 4 Gram pairs [(52, 52), (323, 323)]
+Orrick 77371252455336267181195264 [(17, 17), (17, 17)]
+Gaussian realification 77371252455336267181195264 [(17, 17), (17, 17)]
+all-positive corner 77371252455336267181195264 [(16, 18), (16, 18)]
+Hadamard corner 77371252455336267181195264 [(17, 17), (17, 17)]
+unrestricted order-34 closure Counter({'empty': 188, 'sep': 132, 'survives': 4}) signed classes [92, 'f5c68a27e269cc30d60b0239082c7008b1ab041c4bb489cd29a251ac8f28baa7'] pair-test survivors 2 cross/column seconds 24.21

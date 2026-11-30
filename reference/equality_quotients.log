@@ -1,0 +1,2 @@
+split 16 classes [2, 8, 8, 16] Cdet -4 valid columns [12, 36, 36, 30] two-sided quotients 16
+split 17 classes [1, 1, 8, 8, 8, 8] Cdet 16 valid columns [64, 64, 96, 96, 96, 96] two-sided quotients 64

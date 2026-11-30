@@ -1,0 +1,8 @@
+type 16 quotient stabilizer 8 quotient orbits [8, 8]
+one-minor profile {Fraction(0, 1): 4, Fraction(5, 256): 96, Fraction(3, 128): 192, Fraction(7, 256): 96, Fraction(1, 32): 640, Fraction(9, 256): 32, Fraction(5, 128): 64, Fraction(11, 256): 32} two-minor upper 23/8192 attaining sign/type combinations 8
+one-minor profile {Fraction(0, 1): 4, Fraction(3, 128): 384, Fraction(7, 256): 128, Fraction(1, 32): 384, Fraction(9, 256): 128, Fraction(5, 128): 128} two-minor upper 45/16384 attaining sign/type combinations 16
+type 17 quotient stabilizer 32 quotient orbits [64]
+one-minor profile {Fraction(0, 1): 4, Fraction(11, 512): 192, Fraction(13, 512): 192, Fraction(15, 512): 256, Fraction(1, 32): 128, Fraction(17, 512): 256, Fraction(19, 512): 64, Fraction(21, 512): 64} two-minor upper 365/131072 attaining sign/type combinations 16
+realized for corner ((1, 1), (1, 1)) ({'0': 4, '5/256': 96, '3/128': 192, '7/256': 96, '1/32': 640, '9/256': 32, '5/128': 64, '11/256': 32}, Fraction(23, 8192), 112)
+realized for corner ((1, 1), (-1, -1)) ({'0': 4, '3/128': 384, '7/256': 128, '1/32': 384, '9/256': 128, '5/128': 128}, Fraction(45, 16384), 560)
+realized for corner ((1, 1), (1, -1)) ({'0': 4, '11/512': 192, '13/512': 192, '15/512': 256, '1/32': 128, '17/512': 256, '19/512': 64, '21/512': 64}, Fraction(365, 131072), 272)

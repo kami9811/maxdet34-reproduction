@@ -1,0 +1,74 @@
+certified triangle maximum 9 1 Hermite nodes -1/512 279/512 strict margin >= 19954 *1e-9
+certified triangle maximum 10 29 Hermite nodes -19/512 211/512 strict margin >= 425572 *1e-9
+certified triangle maximum 11 52 Hermite nodes -15/256 197/512 strict margin >= 246439 *1e-9
+certified triangle maximum 12 74 Hermite nodes -35/512 201/512 strict margin >= 528571 *1e-9
+certified triangle maximum 13 94 Hermite nodes -35/512 217/512 strict margin >= 264230 *1e-9
+certified triangle maximum 14 113 Hermite nodes -1/16 15/32 strict margin >= 157436 *1e-9
+certified triangle maximum 15 131 Hermite nodes -29/512 67/128 strict margin >= 400450 *1e-9
+certified triangle maximum 16 146 Hermite nodes -25/512 151/256 strict margin >= 188482 *1e-9
+certified triangle maximum 17 159 Hermite nodes -21/512 339/512 strict margin >= 449829 *1e-9
+certified triangle maximum 18 167 Hermite nodes -9/256 383/512 strict margin >= 160770 *1e-9
+certified triangle maximum 19 171 Hermite nodes -7/256 429/512 strict margin >= 274604 *1e-9
+certified triangle maximum 20 169 Hermite nodes -11/512 15/16 strict margin >= 417977 *1e-9
+certified triangle maximum 21 158 Hermite nodes -9/512 535/512 strict margin >= 68868 *1e-9
+certified triangle maximum 22 139 Hermite nodes -3/256 297/256 strict margin >= 159721 *1e-9
+certified triangle maximum 23 109 Hermite nodes -1/128 657/512 strict margin >= 299500 *1e-9
+certified triangle maximum 24 64 Hermite nodes -1/256 725/512 strict margin >= 54712 *1e-9
+certified triangle maximum 25 4 Hermite nodes 0 797/512 strict margin >= 140766 *1e-9
+k 3 max negative triples 0 raw 1 classes 1
+k 4 max negative triples 1 raw 1 classes 1
+k 5 max negative triples 3 raw 2 classes 2
+k 6 max negative triples 6 raw 3 classes 3
+k 7 max negative triples 11 raw 6 classes 6
+k 8 max negative triples 18 raw 17 classes 17
+k 9 max negative triples 28 raw 85 classes 56
+k 10 max negative triples 40 raw 325 classes 239
+k 11 max negative triples 55 raw 2385 classes 1207
+k 12 max negative triples 74 raw 19832 classes 12707
+k 13 max negative triples 94 raw 170446 classes 86710
+k 14 max negative triples 113 raw 430119 classes 300177
+k 15 max negative triples 131 raw 1299159 classes 766823
+k 16 max negative triples 146 raw 1297688 classes 927204
+k 17 max negative triples 159 raw 1067272 classes 682034
+k 18 max negative triples 167 raw 414299 classes 278522
+k 19 max negative triples 171 raw 157869 classes 99313
+k 20 max negative triples 169 raw 35348 classes 22108
+k 21 max negative triples 158 raw 5852 classes 3645
+k 22 max negative triples 139 raw 689 classes 475
+k 23 max negative triples 109 raw 65 classes 54
+k 24 max negative triples 64 raw 8 classes 8
+k 25 max negative triples 4 raw 1 classes 1
+9 under-triangle-budget 1 determinant-qualified 1
+9 raw-simple 1 labelled [1] distinct by marked count [1] total 1 sha256 db931f2c52980fd8b4e39cd6d903e0b0ccda6dac8031a234634cf75891d50703 agreement True
+10 under-triangle-budget 22 determinant-qualified 12
+10 raw-simple 12 labelled [12] distinct by marked count [12] total 12 sha256 ab847bbf672c00a5b8308383a1618cce44946441a4f1b6e05026dbb0350b2307 agreement True
+11 under-triangle-budget 620 determinant-qualified 199
+11 raw-simple 199 labelled [199, 55] distinct by marked count [199, 1] total 200 sha256 aec51e47bcff887214e2c0f7990f070d5e2e262500b2b021f1dc14b9bf03ff34 agreement True
+12 under-triangle-budget 12707 determinant-qualified 1879
+12 raw-simple 1879 labelled [1879, 318] distinct by marked count [1879, 13] total 1892 sha256 aac6af2e5a2d01a6cc3a21f771691cb4e6335bcdb8ae6dfb2442ed53232dd337 agreement True
+13 under-triangle-budget 86710 determinant-qualified 8364
+13 raw-simple 8364 labelled [8364, 1448, 858] distinct by marked count [8364, 88, 1] total 8453 sha256 228118d767735a7668aa236d9cff08d53da030c919e61c0c3d19dfeacdef1607 agreement True
+14 under-triangle-budget 300177 determinant-qualified 17511
+14 raw-simple 17511 labelled [17511, 4025, 6504] distinct by marked count [17511, 304, 5] total 17820 sha256 37fcacb99e9d103a07f58152dba8b050d07f57ba7194c58b3a9dd12a8acd2c3a agreement True
+15 under-triangle-budget 766823 determinant-qualified 20047
+15 raw-simple 20047 labelled [20047, 7863, 13038] distinct by marked count [20047, 585, 12] total 20644 sha256 6bcf3f86e9778c9dec87c5a92c593b13b5d1d8866c8116165687a14cc4f209ec agreement True
+16 under-triangle-budget 927204 determinant-qualified 14469
+16 raw-simple 14469 labelled [14469, 10892, 25808] distinct by marked count [14469, 734, 25] total 15228 sha256 a80bd0ed2301cf0650df9c20c65051c4f7b40c1aeac889ac49d228c06a29f6de agreement True
+17 under-triangle-budget 682034 determinant-qualified 7621
+17 raw-simple 7621 labelled [7621, 10932, 34391] distinct by marked count [7621, 626, 29] total 8276 sha256 17900cd5a4cf4e078a2a517fc492b025335c859b1b5f26688380720c260252a8 agreement True
+18 under-triangle-budget 278522 determinant-qualified 3138
+18 raw-simple 3138 labelled [3138, 8386, 41490] distinct by marked count [3138, 384, 23] total 3545 sha256 1865aaa40f8801f805cb9d03966db2f71ddfea43c6750b8d4e848e2042e8118d agreement True
+19 under-triangle-budget 99313 determinant-qualified 1124
+19 raw-simple 1124 labelled [1124, 5512, 29052] distinct by marked count [1124, 184, 11] total 1319 sha256 16b83c3f2738741d5ec1ee80ac86604544f443681dae874495bd089f7aa47f51 agreement True
+20 under-triangle-budget 22108 determinant-qualified 353
+20 raw-simple 353 labelled [353, 3199, 35091] distinct by marked count [353, 73, 6] total 432 sha256 3bf29da8a8041a08ff49289a616bf03471796739963f860a3f80edd2b36e34ed agreement True
+21 under-triangle-budget 3645 determinant-qualified 110
+21 raw-simple 110 labelled [110, 1540, 21945] distinct by marked count [110, 25, 2] total 137 sha256 2e52f414127ba4f79fecbfe5d6bdd44611a6f39994103c545bc3037ee7107813 agreement True
+22 under-triangle-budget 475 determinant-qualified 30
+22 raw-simple 30 labelled [30, 786] distinct by marked count [30, 6] total 36 sha256 086cf31ac8bc2af34047429fcbef9120402c64509a3df376db3088a1356f32bb agreement True
+23 under-triangle-budget 54 determinant-qualified 9
+23 raw-simple 9 labelled [9, 253] distinct by marked count [9, 1] total 10 sha256 c872e60b895047f41fa9f8178926a93c35653c4fcb3a695309ec9a14ff42437b agreement True
+24 under-triangle-budget 8 determinant-qualified 2
+24 raw-simple 2 labelled [2] distinct by marked count [2] total 2 sha256 ee4c46364f0418b5444ad78d648acdecad10850d5989f9d48062812fd094a54e agreement True
+25 under-triangle-budget 1 determinant-qualified 1
+25 raw-simple 1 labelled [1] distinct by marked count [1] total 1 sha256 9d1ef7c4344cf9a87b433fc6e04b4cc156fc5180955e18abed792d97ff674ad7 agreement True
