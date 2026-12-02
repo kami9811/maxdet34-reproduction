@@ -79,3 +79,17 @@ python typeI_lift.py 2
 ```
 
 Every equality matrix has a 2-group of effective automorphisms by the elementary argument in odd-symmetry.md. After build.py, run python oddprimes.py (using SymPy) to compute and exactly verify the signed symmetry group orders of the four positive controls.
+
+## Lean proof of deletion of a maximum-incidence vertex
+
+For a signed complete graph on at least four vertices, `SignedTriangles.delete_max_density` proves that deleting any vertex lying in the largest number of negative triangles cannot increase their fraction among all triangles. `SignedTriangles.reachable_of_density` builds the reverse vertex-addition chain. Each added vertex has maximum incidence in the resulting graph, and every layer of size at least three satisfies the target density cutoff. This justifies the density pruning in the [independent census](TWO-GRAPH.md). Its determinant thresholds and canonical graph generation are checked separately there.
+
+The [Lean source](lean/TriangleDeletion.lean) includes the statements and their axiom reports. With Elan installed, run these commands from the repository root. The project pins Lean 4.32.2 and the mathlib revision. The cache command downloads the compiled dependencies for the imports in this file.
+
+```sh
+cd lean
+sed -n 's/^import //p' TriangleDeletion.lean | xargs lake exe cache get
+lake build
+lake env lean TriangleDeletion.lean
+lake env leanchecker --verbose TriangleDeletion
+```
